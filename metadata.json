@@ -1,0 +1,7 @@
+{
+  "name": "Vietnamese Pronunciation Coach for Kids",
+  "description": "An AI-powered application designed to help children practice and improve their Vietnamese pronunciation. The app records the child's voice, analyzes it using AI, and provides a score with friendly, encouraging feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
